@@ -17,7 +17,7 @@
     "Quel talent secret aimerais-tu avoir ?",
     "Qu'est-ce qui te ferait vraiment plaisir, là, maintenant ?"
   ];
-  var DEFAULT_QUESTION = "Quelle est la question que tu n'oses jamais poser ?";
+  var DEFAULT_QUESTION = "En quelle année Hector Berlioz a écrit la damnation de Faust ?";
 
   var dieA = document.getElementById("dieA");
   var dieB = document.getElementById("dieB");
