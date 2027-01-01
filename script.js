@@ -10,7 +10,7 @@
     5: [0,2,4,6,8],
     6: [0,2,3,5,6,8]
   };
-  var QUESTION = "Tu es arrivé au Boulevard Hector Berlioz. Grand compositeur du XIXè siècle. En quelle année a-t-il composé La damnation de Faust ?";
+  var QUESTION = "Tu es arrivé (e) au Boulevard Hector Berlioz. Compositeur du XIXè siècle. En quelle année a-t-il composé La damnation de Faust ?";
 
   var dieA = document.getElementById("dieA");
   var dieB = document.getElementById("dieB");
