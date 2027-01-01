@@ -267,10 +267,6 @@ h1 .huit { color: var(--felt); }
 .question-sub { margin: 12px 0 0; color: var(--muted); font-size: .95rem; }
 
 
-footer {
-  margin-top: 30px; text-align: center;
-  color: var(--muted); font-size: .92rem;
-}
 
 @media (max-width: 860px) {
   .wrap { padding: 20px 14px 40px; }
