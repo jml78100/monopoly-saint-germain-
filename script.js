@@ -19,9 +19,7 @@
   var totalBox = document.getElementById("totalBox");
   var totalNum = document.getElementById("totalNum");
   var rollBtn = document.getElementById("rollBtn");
-  var presentBtn = document.getElementById("presentBtn");
   var soundBtn = document.getElementById("soundBtn");
-  var layout = document.getElementById("layout");
   var questionCard = document.getElementById("questionCard");
   var questionText = document.getElementById("questionText");
   var questionSub = document.getElementById("questionSub");
@@ -156,12 +154,6 @@
         settle(pickPair());
       }
     }, 85);
-  });
-
-  presentBtn.addEventListener("click", function () {
-    var on = layout.classList.toggle("presentation");
-    presentBtn.textContent = on ? "Quitter la présentation" : "Mode présentation";
-    if (on) window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   soundBtn.addEventListener("click", function () {
