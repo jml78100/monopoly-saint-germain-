@@ -16,7 +16,7 @@
       <header>
         <p class="kicker">Deux dés · Un destin</p>
         <h1>Monopoly<br />Saint-Germain</h1>
-        <p class="lede">Écris la question que le lancer doit révéler, puis lance les dés. La combinaison change… le total, jamais.</p>
+        <p class="lede">Lance les dés. La combinaison change… le total, jamais, et la question se révèle.</p>
       </header>
 
       <div class="layout" id="layout">
@@ -57,28 +57,15 @@
 
           <section class="question-card" id="questionCard" aria-live="polite">
             <p class="question-tag" id="questionTag">La question du 8</p>
-            <p class="question-text" id="questionText">Ta question apparaîtra ici après le lancer.</p>
-            <p class="question-sub" id="questionSub">Écris-la dans le panneau ci-contre, puis lance les dés.</p>
+            <p class="question-text" id="questionText">La question apparaîtra ici après le lancer.</p>
+            <p class="question-sub" id="questionSub">Lance les dés pour la révéler.</p>
           </section>
         </main>
 
         <aside class="sidebar" id="sidebar">
-          <section class="panel" aria-labelledby="editorTitle">
-            <h2 id="editorTitle"><span class="step">1</span>Ta question</h2>
-            <p class="hint">C'est toi qui la détermines. Elle se révélera à chaque lancer, dès que les dés afficheront leur total de 8.</p>
-            <label for="questionInput" class="hint question-label">Question à révéler</label>
-            <textarea id="questionInput" maxlength="240" placeholder="Ex. : Si tu pouvais dîner avec n'importe qui, qui choisirais-tu ?">En quelle année Hector Berlioz a écrit la damnation de Faust ?</textarea>
-            <div class="char-row">
-              <span class="saved-note" id="savedNote">Prête à être révélée</span>
-              <span><span id="charCount">0</span> / 240</span>
-            </div>
-
-            <p class="hint suggestions-title">Pas d'idée ? Pioche-en une :</p>
-            <div class="chips" id="chips"></div>
-          </section>
 
           <section class="panel" aria-labelledby="statsTitle">
-            <h2 id="statsTitle"><span class="step">2</span>Le verdict des dés</h2>
+            <h2 id="statsTitle"><span class="step">1</span>Le verdict des dés</h2>
             <p class="hint">Relance autant de fois que tu veux. Le hasard fait semblant, le 8 décide.</p>
             <div class="stats">
               <div class="stat"><b id="statRolls">0</b><span>Lancers</span></div>

@@ -1,4 +1,4 @@
-button, input, textarea, summary { min-height: 2.75rem; }
+button, summary { min-height: 2.75rem; }
 body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
 
 :root {
@@ -45,7 +45,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 button { font: inherit; cursor: pointer; }
-button:focus-visible, textarea:focus-visible {
+button:focus-visible {
   outline: 3px solid var(--gold-bright);
   outline-offset: 2px;
 }
@@ -289,31 +289,6 @@ h1 .huit { color: var(--felt); }
   font-size: .85rem; font-weight: 800;
   vertical-align: -6px; margin-right: 8px;
 }
-textarea {
-  width: 100%; resize: vertical;
-  min-height: 92px;
-  border: 1.5px solid var(--line); border-radius: 14px;
-  background: var(--surface-2); color: var(--ink);
-  font: inherit; font-size: 1.05rem; line-height: 1.45;
-  padding: 13px 15px;
-}
-textarea::placeholder { color: var(--muted); }
-.char-row {
-  display: flex; justify-content: space-between; align-items: center;
-  margin-top: 8px; font-size: .85rem; color: var(--muted);
-}
-.saved-note { font-weight: 600; color: var(--felt); }
-@media (prefers-color-scheme: dark) { .saved-note { color: var(--gold-bright); } }
-
-.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-.chip {
-  border: 1px solid var(--line); background: var(--surface-2);
-  color: var(--ink); border-radius: 999px;
-  padding: 8px 14px; font-size: .88rem; font-weight: 600;
-  min-height: 40px; text-align: left;
-}
-.chip:hover { border-color: var(--gold); }
-
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .stat {
   background: var(--surface-2); border-radius: 16px;
@@ -349,17 +324,6 @@ footer {
   html { scroll-behavior: auto; }
 }
 
-/* Styles déplacés depuis les attributs style de index.html */
-.question-label {
-  display: block;
-  margin-bottom: 8px;
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.suggestions-title {
-  margin: 18px 0 0;
-}
 
 .history-title {
   font-size: 1rem;

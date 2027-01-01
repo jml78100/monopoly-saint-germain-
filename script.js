@@ -10,14 +10,7 @@
     5: [0,2,4,6,8],
     6: [0,2,3,5,6,8]
   };
-  var SUGGESTIONS = [
-    "Quel est ton plus beau souvenir de géocaching ?",
-    "Si tu gagnais un voyage demain, tu partirais où ?",
-    "Quelle est la chose la plus folle que tu aies jamais faite ?",
-    "Quel talent secret aimerais-tu avoir ?",
-    "Qu'est-ce qui te ferait vraiment plaisir, là, maintenant ?"
-  ];
-  var DEFAULT_QUESTION = "En quelle année Hector Berlioz a écrit la damnation de Faust ?";
+  var QUESTION = "En quelle année Hector Berlioz a écrit la damnation de Faust ?";
 
   var dieA = document.getElementById("dieA");
   var dieB = document.getElementById("dieB");
@@ -32,17 +25,12 @@
   var questionCard = document.getElementById("questionCard");
   var questionText = document.getElementById("questionText");
   var questionSub = document.getElementById("questionSub");
-  var questionInput = document.getElementById("questionInput");
-  var charCount = document.getElementById("charCount");
-  var savedNote = document.getElementById("savedNote");
-  var chips = document.getElementById("chips");
   var historyEl = document.getElementById("history");
   var statRolls = document.getElementById("statRolls");
   var statRate = document.getElementById("statRate");
   var confetti = document.getElementById("confetti");
 
   var rolls = 0;
-  var revealed = false;
   var rolling = false;
   var soundOn = true;
   var lastPairIndex = -1;
@@ -70,34 +58,6 @@
   }
   showFace(dieA, valueA, 3, "Premier dé");
   showFace(dieB, valueB, 5, "Second dé");
-
-  function currentQuestion() {
-    var q = questionInput.value.trim();
-    return q || DEFAULT_QUESTION;
-  }
-
-  function refreshQuestion() {
-    charCount.textContent = questionInput.value.length;
-    savedNote.textContent = questionInput.value.trim()
-      ? "✓ Ta question est prête"
-      : "Question par défaut si tu n'écris rien";
-    if (revealed) questionText.textContent = currentQuestion();
-  }
-  questionInput.addEventListener("input", refreshQuestion);
-  refreshQuestion();
-
-  SUGGESTIONS.forEach(function (text) {
-    var chip = document.createElement("button");
-    chip.type = "button";
-    chip.className = "chip";
-    chip.textContent = text;
-    chip.addEventListener("click", function () {
-      questionInput.value = text;
-      refreshQuestion();
-      questionInput.focus();
-    });
-    chips.appendChild(chip);
-  });
 
   function clickSound(freq, delay) {
     if (!soundOn) return;
@@ -178,9 +138,8 @@
     statRate.textContent = "100 %";
     addHistory(a, b);
 
-    revealed = true;
     questionCard.classList.add("revealed");
-    questionText.textContent = currentQuestion();
+    questionText.textContent = QUESTION;
     questionSub.textContent = a + " + " + b + " = 8. Le destin a parlé — à toi de répondre, ou de relancer.";
     // Relancer l'animation de révélation à chaque fois
     questionText.style.animation = "none";

@@ -1,6 +1,6 @@
 # Monopoly Saint-Germain
 
-Site de dés : deux dés qui retombent toujours sur un total de 8, puis révèlent la question déterminée par l'utilisateur.
+Site de dés : deux dés qui retombent toujours sur un total de 8, puis révèlent la question « En quelle année Hector Berlioz a écrit la damnation de Faust ? ».
 
 ## Structure
 
@@ -10,4 +10,4 @@ Site de dés : deux dés qui retombent toujours sur un total de 8, puis révèle
 
 ## Utilisation
 
-Ouvre `index.html` dans un navigateur, écris ta question dans le panneau « Ta question », puis lance les dés.
+Ouvre `index.html` dans un navigateur, puis lance les dés.
