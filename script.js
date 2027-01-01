@@ -21,6 +21,7 @@
   var rollBtn = document.getElementById("rollBtn");
   var soundBtn = document.getElementById("soundBtn");
   var questionCard = document.getElementById("questionCard");
+  var questionTag = document.getElementById("questionTag");
   var questionText = document.getElementById("questionText");
   var questionSub = document.getElementById("questionSub");
   var confetti = document.getElementById("confetti");
@@ -50,8 +51,6 @@
     valueEl.textContent = value;
     el.setAttribute("aria-label", label + " : " + value);
   }
-  showFace(dieA, valueA, 3, "Premier dé");
-  showFace(dieB, valueB, 5, "Second dé");
 
   function clickSound(freq, delay) {
     if (!soundOn) return;
@@ -118,6 +117,7 @@
 
 
     questionCard.classList.add("revealed");
+    questionTag.textContent = "La question du 8";
     questionText.textContent = QUESTION;
     questionSub.textContent = a + " + " + b + " = 8. Le destin a parlé — à toi de répondre, ou de relancer.";
     // Relancer l'animation de révélation à chaque fois
