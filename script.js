@@ -25,12 +25,8 @@
   var questionCard = document.getElementById("questionCard");
   var questionText = document.getElementById("questionText");
   var questionSub = document.getElementById("questionSub");
-  var historyEl = document.getElementById("history");
-  var statRolls = document.getElementById("statRolls");
-  var statRate = document.getElementById("statRate");
   var confetti = document.getElementById("confetti");
 
-  var rolls = 0;
   var rolling = false;
   var soundOn = true;
   var lastPairIndex = -1;
@@ -104,17 +100,6 @@
     return PAIRS[idx];
   }
 
-  function addHistory(a, b) {
-    if (rolls === 1) historyEl.innerHTML = "";
-    var chip = document.createElement("span");
-    chip.className = "hist-chip";
-    chip.innerHTML = "#" + rolls + " · " + a + " + " + b + " = <b>8</b>";
-    historyEl.insertBefore(chip, historyEl.firstChild);
-    while (historyEl.children.length > 12) {
-      historyEl.removeChild(historyEl.lastChild);
-    }
-  }
-
   function settle(pair) {
     var a = pair[0], b = pair[1];
     dieA.classList.remove("rolling-a");
@@ -133,10 +118,6 @@
     void totalBox.offsetWidth;
     totalBox.classList.add("pop");
 
-    rolls += 1;
-    statRolls.textContent = rolls;
-    statRate.textContent = "100 %";
-    addHistory(a, b);
 
     questionCard.classList.add("revealed");
     questionText.textContent = QUESTION;

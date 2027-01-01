@@ -68,13 +68,7 @@ h1 .huit { color: var(--felt); }
 @media (prefers-color-scheme: dark) { h1 .huit { color: var(--gold-bright); } }
 .lede { margin: 0; font-size: 1.08rem; line-height: 1.5; color: var(--muted); max-width: 34rem; }
 
-.layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr);
-  gap: 20px; align-items: start;
-}
-.layout.presentation { grid-template-columns: minmax(0, 1fr); max-width: 780px; margin: 0 auto; }
-.layout.presentation .sidebar { display: none; }
+.layout { max-width: 780px; margin: 0 auto; }
 
 /* ---------- Table de jeu ---------- */
 .table {
@@ -272,40 +266,6 @@ h1 .huit { color: var(--felt); }
 }
 .question-sub { margin: 12px 0 0; color: var(--muted); font-size: .95rem; }
 
-/* ---------- Panneau latéral ---------- */
-.sidebar { display: flex; flex-direction: column; gap: 20px; }
-.panel {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  padding: 22px;
-}
-.panel h2 { margin: 0 0 6px; font-size: 1.22rem; font-weight: 800; }
-.panel .hint { margin: 0 0 14px; color: var(--muted); font-size: .95rem; line-height: 1.45; }
-.step {
-  display: inline-grid; place-items: center;
-  width: 26px; height: 26px; border-radius: 50%;
-  background: var(--felt); color: #fff;
-  font-size: .85rem; font-weight: 800;
-  vertical-align: -6px; margin-right: 8px;
-}
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-.stat {
-  background: var(--surface-2); border-radius: 16px;
-  padding: 14px 8px 12px; text-align: center;
-}
-.stat b { display: block; font-size: 1.55rem; font-weight: 800; line-height: 1.1; font-variant-numeric: tabular-nums; }
-.stat span { font-size: .76rem; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
-
-.history { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
-.history .empty { color: var(--muted); font-size: .94rem; margin: 0; }
-.hist-chip {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: .86rem; font-weight: 700;
-  background: var(--surface-2); border: 1px solid var(--line);
-  border-radius: 999px; padding: 7px 13px;
-}
-.hist-chip b { color: var(--gold); }
 
 footer {
   margin-top: 30px; text-align: center;
@@ -313,7 +273,6 @@ footer {
 }
 
 @media (max-width: 860px) {
-  .layout { grid-template-columns: minmax(0, 1fr); }
   .wrap { padding: 20px 14px 40px; }
   .table { padding: 28px 16px 26px; border-radius: 24px; }
   .roll-btn { width: 100%; max-width: 340px; }
@@ -325,7 +284,3 @@ footer {
 }
 
 
-.history-title {
-  font-size: 1rem;
-  margin: 20px 0 10px;
-}
